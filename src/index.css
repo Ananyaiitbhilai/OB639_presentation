@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    
+    --primary: 230 60% 58%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 230 80% 70%;
+    
+    --secondary: 270 60% 60%;
+    --secondary-foreground: 0 0% 100%;
+    
+    --accent: 290 70% 65%;
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --muted: 210 20% 95%;
+    --muted-foreground: 215 16% 47%;
+    
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 230 60% 58%;
+    
+    --radius: 0.75rem;
+    
+    /* Presentation-specific colors */
+    --slide-bg: 0 0% 100%;
+    --slide-title: 230 60% 30%;
+    --slide-text: 222 47% 11%;
+    --slide-accent: 230 60% 58%;
+    --slide-highlight: 290 70% 65%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(230 60% 58%), hsl(270 60% 60%));
+    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%), hsl(230 60% 98%));
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
