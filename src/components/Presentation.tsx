@@ -615,9 +615,9 @@ const slides = [
     <div className="text-center space-y-12">
       <h1 className="text-6xl font-bold text-slide-title">Now Let's See What Actually Happened</h1>
       <div className="bg-slide-accent/10 p-8 rounded-lg mx-auto max-w-4xl">
-        <p className="text-3xl text-slide-text mb-6">The Contest Results</p>
+        <p className="text-3xl text-slide-text mb-6">The Results</p>
         <p className="text-2xl text-slide-text">
-          We ran a competition with 25 different agent architectures across multiple scenarios to test social coordination capabilities.
+          Evaluated 25 different agent architectures across multiple scenarios to test social coordination capabilities.
         </p>
       </div>
       <p className="text-2xl text-slide-accent font-semibold">
@@ -633,7 +633,7 @@ const slides = [
   // Slide 24: What Did We Learn? The Results
   <Slide key={24}>
     <h1 className="text-5xl font-bold text-slide-title mb-8">What Did We Learn? The Results</h1>
-    <h2 className="text-3xl font-semibold text-slide-accent mb-6">Contest Results - The Bottom Line</h2>
+    <h2 className="text-3xl font-semibold text-slide-accent mb-6">Our Results - The Bottom Line</h2>
     <div className="grid grid-cols-2 gap-10 items-start">
       <div className="space-y-8">
         <div>
